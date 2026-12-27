@@ -11,3 +11,949 @@ examplekeyword 2:
   description: My custom shortcut with the keyword examplekeyword and 2 arguments.
   tags:
   - example
+
+w 2:
+  url: https://<language>.wikipedia.org/wiki/Special:Search?go=Article&search=<query>
+  title: Wikipedia
+
+wnl 1:
+  url: https://nl.wikipedia.org/wiki/Special:Search?go=Article&search=<query>
+  title: Wikipedia NL
+
+wnlr 0:
+  url: https://nl.wikipedia.org/wiki/Speciaal:Willekeurig
+  title: Wikipedia NL - willekeurig
+
+dwnl 1:
+  url: https://duckduckgo.com/?q=<query>%20site:https://nl.wikipedia.org
+  title: Wikipedia NL via DuckDuckGo
+
+dw 1:
+  include: dwnl 1
+
+wpl 1:
+  url: https://pl.wikipedia.org/wiki/Special:Search?go=Article&search=<query>
+  title: Wikipedia PL
+
+wplr 0:
+  url: https://pl.wikipedia.org/wiki/Specjalna:Losowa_strona
+  title: Wikipedia PL - losowa
+
+dwpl 1:
+  url: https://duckduckgo.com/?q=<query>%20site:https://pl.wikipedia.org
+  title: Wikipedia PL via DuckDuckGo
+
+weo 1:
+  url: https://eo.wikipedia.org/wiki/Special:Search?go=Article&search=<query>
+  title: Wikipedia EO
+
+weor 0:
+  url: https://eo.wikipedia.org/wiki/Speciala%C4%B5o:Hazarda_pa%C4%9Do
+  title: Wikipedia EO - hazarda
+
+dweo 1:
+  url: https://duckduckgo.com/?q=<query>%20site:https://eo.wikipedia.org
+  title: Wikipedia EO via DuckDuckGo
+
+wen 1:
+  url: https://en.wikipedia.org/wiki/Special:Search?go=Article&search=<query>
+  title: Wikipedia EN
+
+wenr 0:
+  url: https://en.wikipedia.org/wiki/Special:Random
+  title: Wikipedia EN - random
+
+dwen 1:
+  url: https://duckduckgo.com/?q=<query>%20site:https://en.wikipedia.org
+  title: Wikipedia EN via DuckDuckGo
+
+wfr 1:
+  url: https://fr.wikipedia.org/wiki/Special:Search?go=Article&search=<query>
+  title: Wikipedia FR
+
+wfrr 0:
+  url: https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Page_au_hasard
+  title: Wikipedia FR - hasard
+
+dwfr 1:
+  url: https://duckduckgo.com/?q=<query>%20site:https://fr.wikipedia.org
+  title: Wikipedia FR via DuckDuckGo
+
+ww 1:
+  url: https://<$language>.wiktionary.org/wiki/Special:Search?go=Article&search=<article>
+  title: Wiktionary
+
+wwnl 1:
+  url: https://nl.wiktionary.org/wiki/Special:Search?go=Article&search=<article>
+  title: Wikiwoordenboek
+
+wwpl 1:
+  url: https://pl.wiktionary.org/wiki/Special:Search?go=Article&search=<article>
+  title: Wikisłownik
+
+wweo 1:
+  url: https://eo.wiktionary.org/wiki/Special:Search?go=Article&search=<article>
+  title: Vikivortaro
+
+wwen 1:
+  url: https://en.wiktionary.org/wiki/Special:Search?go=Article&search=<article>
+  title: Wiktionary
+
+wwfr 1:
+  url: https://fr.wiktionary.org/wiki/Special:Search?go=Article&search=<article>
+  title: Wiktionnaire
+
+wl 0:
+  url: https://www.welklidwoord.nl/
+  title: Welk lidwoord
+
+wl 1:
+  url: https://www.welklidwoord.nl/<woord>
+  title: Welk lidwoord
+
+ld 0:
+  url: https://www.ldoceonline.com/
+  title: Longman Dictionary of Contemporary English (LDOCE)
+
+ld 1:
+  url: https://www.ldoceonline.com/search/?q=<word>
+  title: Longman Dictionary of Contemporary English (LDOCE)
+
+cw 0:
+  url: https://combinatiewoordenboek.nl/
+  title: Combinatiewoordenboek
+
+cw 1:
+  url: https://combinatiewoordenboek.nl/get.php?lex=<query>
+  title: Combinatiewoordenboek
+
+anw 0:
+  url: https://anw.ivdnt.org/search
+  title: ANW
+
+anw 1:
+  url: https://anw.ivdnt.org/search?type=simple&q=<query>
+  title: ANW
+
+wlist 0:
+  url: https://woordenlijst.org/
+  title: Woordenlijst
+
+wlist 1:
+  url: https://woordenlijst.org/zoeken/?q=<query>
+  title: Woordenlijst
+
+taal 1:
+  url: https://duckduckgo.com/?q=<query>+%28site%3Aonzetaal.nl+OR+site%3Ataaladvies.net+OR+site%3Ahttps://www.vlaanderen.be/team-taaladvies/taaladviezen%29
+  title: Taaladvies via DuckDuckGo
+
+gtaal 1:
+  url: https://www.google.com/search?q=<query>+%28site%3Aonzetaal.nl+OR+site%3Ataaladvies.net+OR+site%3Ahttps://www.vlaanderen.be/team-taaladvies/taaladviezen%29
+  title: Taaladvies via Google
+
+ot 0:
+  url: https://onzetaal.nl/taalloket
+  title: Onze Taal
+
+ta 0:
+  url: https://onzetaal.nl/taalloket
+  title: Taaladvies
+
+tabe 0:
+  url: https://www.vlaanderen.be/team-taaladvies/taaladviezen
+  title: Taaladvies België
+
+frvnl 0:
+  url: https://nl.forvo.com/
+  title: Forvo Nederlands
+
+frvnl 1:
+  url: https://nl.forvo.com/search/<woord>/
+  title: Forvo Nederlands
+
+frven 0:
+  url: https://en.forvo.com/
+  title: Forvo English
+
+frven 1:
+  url: https://en.forvo.com/search/<word>/
+  title: Forvo English
+
+frvfr 0:
+  url: https://fr.forvo.com/
+  title: Forvo Français
+
+frvfr 1:
+  url: https://fr.forvo.com/search/<mot>/
+  title: Forvo Français
+
+dl 0:
+  url: https://www.deepl.com/nl/translator
+  title: DeepL
+
+dpl 0:
+  url: https://www.deepl.com/nl/translator
+  title: DeepL
+
+dl 3:
+  url: https://www.deepl.com/translator#<lang1>/<lang2>/<tekst>
+  title: DeepL
+
+dpl 3:
+  url: https://www.deepl.com/translator#<lang1>/<lang2>/<tekst>
+  title: DeepL
+
+edu 0:
+  url: https://www.edukado.net
+  title: Edukado.net
+
+eduins 0:
+  url: https://edukado.net/instrumaterialoj
+  title: Edukado.net - Instrumaterialoj
+
+eduins 1:
+  url: https://edukado.net/instrumaterialoj?montrirezulton=1&dat%5Btipo%5D=-1&dat%5Bkategorio%5D=-1&dat%5Bverkintoj%5D=&dat%5Blingvo%5D=-1&dat%5Bsolvoj%5D=-1&dat%5Bklarigoj%5D=-1&dat%5Bakademio%5D=-1&dat%5Bserchvorto%5D=<query>&sendi=+Ser%C4%89i+
+  title: Edukado.net - Instrumaterialoj
+
+eduker 0:
+  url: https://edukado.net/ekzamenoj/ker
+  title: KER-ekzamenoj
+
+eduek 0:
+  url: https://edukado.net/ekparolu
+  title: Ekparolu!
+
+eduag 0:
+  url: https://edukado.net/ekparolu?m=agendo
+  title: Ekparolu! - agendo
+
+bol 0:
+  url: https://www.bol.com/nl/nl/
+  title: Bol.com
+
+bol 1:
+  url: https://www.bol.com/nl/nl/s/?searchtext=<query>
+  title: Bol.com
+
+a 0:
+  url: https://www.amazon.nl/
+  title: Amazon NL
+
+a 1:
+  url: https://www.amazon.nl/s?k=<query>
+  title: Amazon NL
+
+anl 0:
+  url: https://www.amazon.nl/
+  title: Amazon NL
+
+anl 1:
+  url: https://www.amazon.nl/s?k=<query>
+  title: Amazon NL
+
+apl 0:
+  url: https://www.amazon.pl/
+  title: Amazon PL
+
+apl 1:
+  url: https://www.amazon.pl/s?k=<query>
+  title: Amazon PL
+
+acom 0:
+  url: https://www.amazon.com/
+  title: Amazon COM
+
+acom 1:
+  url: https://www.amazon.com/s?k=<query>
+  title: Amazon COM
+
+ade 0:
+  url: https://www.amazon.de/
+  title: Amazon DE
+
+ade 1:
+  url: https://www.amazon.de/s?k=<query>
+  title: Amazon DE
+
+afr 0:
+  url: https://www.amazon.fr/
+  title: Amazon FR
+
+afr 1:
+  url: https://www.amazon.fr/s?k=<query>
+  title: Amazon FR
+
+kindle 0:
+  url: https://www.amazon.com/hz/mycd/digital-console/contentlist/pdocs/dateDsc/
+  title: Amazon Kindle
+
+bb 0:
+  url: https://boekenbalie.nl/
+  title: BoekenBalie
+
+bb 1:
+  url: https://boekenbalie.nl/#%7B%22hr-search%22%3A%7B%22search_term%22%3A%22<query>%22%2C%22filters%22%3A%5B%5D%2C%22sorting%22%3A%5B%5D%2C%22offsets%22%3A%7B%22category%22%3A6%2C%22brand%22%3A5%2C%22product%22%3A42%7D%7D%7D
+  title: BoekenBalie
+
+knnvu 0:
+  url: https://knnvuitgeverij.nl/
+  title: KNNV Uitgeverij
+
+libfol 0:
+  url: https://www.liberafolio.org
+  title: Libera Folio
+
+civ 0:
+  url: https://www.esperantio.net
+  title: Esperanta Civito
+
+uea 0:
+  url: https://uea.org/aktuale
+  title: Gazetaraj Komunikoj de UEA
+
+ls 0:
+  url: https://uea.org/aktuale
+  title: Libroservo de UEA
+
+ls 1:
+  url: https://katalogo.uea.org/katalogo.php?retrovo=<libro>&kondicho=havata&trovu=Trovu+en+la+reta+katalogo
+  title: Libroservo de UEA
+
+fel 0:
+  url: https://www.esperanto.be/cgi-bin/mal/Web_store/web_storeie.cgi
+  title: Retbutiko de FEL
+
+pmeg 0:
+  url: https://bertilow.com/pmeg/index.html
+  title: Plena Manlibro de Esperanta Gramatiko
+
+pmeg 1:
+  url: https://duckduckgo.com/?q=<query>%20site:bertilow.com/pmeg
+  title: PMEG via DuckDuckGo
+
+dpmeg 1:
+  url: https://duckduckgo.com/?q=<query>%20site:bertilow.com/pmeg
+  title: PMEG via DuckDuckGo
+
+gpmeg 1:
+  url: https://www.google.com/search?q=<query>&as_epq=&num=20&hl=eo&as_sitesearch=bertilow.com/pmeg
+  title: PMEG via Google
+
+sjp 0:
+  url: https://sjp.pwn.pl/
+  title: Słownik języka polskiego PWN
+
+sjp 1:
+  url: https://sjp.pwn.pl/szukaj/<query>.html
+  title: Słownik języka polskiego PWN
+
+kal 0:
+  url: https://www.kalender-365.nl/
+  title: Kalender 365
+
+week 0:
+  url: https://www.kalender-365.nl/weeknummer.html
+  title: Weeknummer
+
+maan 0:
+  url: https://www.kalender-365.nl/maan/actuele-maanstand.html
+  title: Maanstand
+
+zon 0:
+  url: https://www.msimons.nl/tools/daglicht-tabel/index.php
+  title: Zonsopkomst en zonsondergang
+
+dag 0:
+  url: https://daglengte.nl/?name=Rotterdam%2C%20Zuid-Holland%2C%20Nederland&lat=51.9244424&lon=4.4777500
+  title: Daglengte Rotterdam
+
+dagl 0:
+  include: dag 0
+
+dagrtm 0:
+  include: dag 0
+
+dagbyd 0:
+  url: https://daglengte.nl/?name=Bydgoszcz%2C%20Woiwodschap%20Koejavi%C3%AB-Pommeren%2C%20Polen&lat=53.1219648&lon=18.0002529
+  title: Daglengte Bydgoszcz
+
+dagfr 0:
+  url: https://daglengte.nl/?name=Baug%C3%A9-en-Anjou%2C%20Saumur%2C%20Maine-et-Loire%2C%20Pays%20de%20la%20Loire%2C%20Metropolitaans%20Frankrijk%2C%2049150%2C%20Frankrijk&lat=47.5612379&lon=-0.1036842
+  title: Daglengte Frankrijk
+
+kijk 0:
+  url: https://nmodata.nl/visual/kijken-overnight-dag
+  title: Kijkcijfers
+
+myf 0:
+  url: https://mijn.youforce.com/dashboard
+  title: Mijn Youforce
+
+meldr 0:
+  url: https://meldr.rotterdam.nl/
+  title: MeldR
+
+vogel 1:
+  url: https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/?q=<query>
+  title: Vogelgids
+
+vogels 0:
+  url: https://vogelskijken.nl/
+  title: Vogelskijken
+
+vogelr 0:
+  url: https://vogelskijken.nl/rubrieken/vogelradar/
+  title: Vogelradar
+
+wzp 0:
+  url: https://www.wandelzoekpagina.nl/
+  title: WandelZoekpagina
+
+wzpz 0:
+  url: https://www.wandelzoekpagina.nl/dagwandelingen/
+  title: WandelZoekpagina
+
+obs 0:
+  url: https://waarneming.nl/
+  title: Waarneming.nl
+
+obs 1:
+  url: https://waarneming.nl/search/?q=<query>
+  title: Waarneming.nl
+
+cinema 0:
+  url: https://www.cinema.nl/
+  title: Cinema.nl
+
+cinema 1:
+  url: https://www.cinema.nl/zoeken?q=<query>
+  title: Cinema.nl
+
+film 1:
+  url: https://www.filmvandaag.nl/zoek?categorie=films&zoekterm=<query>
+  title: FilmVandaag.nl
+
+lant 0:
+  url: https://www.lantarenvenster.nl/film/
+  title: LantarenVenster
+
+kino 0:
+  url: https://kinorotterdam.nl/
+  title: Kino Rotterdam
+
+npo 1:
+  url: https://www.nporadio<radio>.nl/
+  title: NPO radio
+
+npo 0:
+  url: https://npo.nl/start/live
+  title: NPO start
+
+nos 0:
+  url: https://www.nos.nl/
+  title: NOS
+
+nos 1:
+  url: https://nos.nl/zoeken?q=<query>
+  title: NOS
+
+tele 0:
+  url: https://nos.nl/teletekst
+  title: NOS Teletekst
+
+tele 1:
+  url: https://nos.nl/teletekst/<query>
+  title: NOS Teletekst
+
+rijn 0:
+  url: https://www.rijnmond.nl/
+  title: RTV Rijnmond
+
+rtl 0:
+  url: https://www.rtl.nl/
+  title: RTL Nieuws
+
+vk 0:
+  url: https://www.volkskrant.nl/
+  title: Volkskrant
+
+vk 1:
+  url: https://www.volkskrant.nl/zoeken/resultaten/?query=<query>&type=all_articles&sortBy=relevance&from=full_period
+  title: Volkskrant
+
+tr 0:
+  url: https://www.trouw.nl/
+  title: Trouw
+
+tr 1:
+  url: https://www.trouw.nl/zoeken/resultaten/?query=<query>&type=all_articles&sortBy=relevance&from=full_period
+  title: Trouw
+
+pr 0:
+  url: https://www.parool.nl/
+  title: Het Parool
+
+pr 1:
+  url: https://www.parool.nl/zoeken/resultaten/?query=<query>&type=all_articles&sortBy=relevance&from=full_period
+  title: Het Parool
+
+ad 0:
+  url: https://www.ad.nl/
+  title: Algemeen Dagblad
+
+ad 1:
+  url: https://www.ad.nl/zoeken/?query=<query>
+  title: Algemeen Dagblad
+
+adr 0:
+  url: https://www.ad.nl/rotterdam/
+  title: Algemeen Dagblad Rotterdam
+
+adtv 0:
+  url: https://www.ad.nl/tv-gids
+  title: AD TV gids
+
+nutv 0:
+  url: https://www.nu.nl/tvgids
+  title: nu.nl TV gids
+
+nrc 0:
+  url: https://www.nrc.nl/
+  title: NRC
+
+nrc 1:
+  url: https://www.nrc.nl/search/?size=10&offset=0&query=<query>
+  title: NRC
+
+wyb 0:
+  url: https://wyborcza.pl/0,0.html
+  title: Gazeta Wyborcza
+
+wyb 1:
+  url: https://wyborcza.pl/?query=<query>
+  title: Gazeta Wyborcza
+
+pol 0:
+  url: https://wyborcza.pl/0,0.html
+  title: Tygodnik Polityka
+
+pol 1:
+  url: https://www.polityka.pl/search?phrase=<query>
+  title: Tygodnik Polityka
+
+polwoj 0:
+  url: https://www.polityka.pl/search?phrase=Micha%C5%82%20Fiszer,%20wsp%C3%B3%C5%82pr.%20Jacek%20Fiszer
+  title: Tygodnik Polityka - … dzień wojny
+
+krypol 0:
+  url: https://krytykapolityczna.pl/
+  title: Krytyka Polityczna
+
+pismo 0:
+  url: https://magazynpismo.pl/
+  title: Magazyn Pismo
+
+tygp 0:
+  url: https://www.tygodnikpowszechny.pl/
+  title: Tygodnik Powszechny
+
+oko 0:
+  url: https://oko.press/
+  title: oko.press
+
+guard 0:
+  url: https://www.theguardian.com/europe
+  title: The Guardian
+
+nyt 0:
+  url: https://www.nytimes.com/
+  title: The New York Times
+
+nyt 1:
+  url: https://www.nytimes.com/search?query=<query>
+  title: The New York Times
+
+ndl 0:
+  url: https://neerlandistiek.nl/
+  title: Neerlandistiek
+
+lage 0:
+  url: https://www.de-lage-landen.com/
+  title: De Lage Landen
+
+gard 0:
+  url: https://www.gardenersworldmagazine.nl/
+  title: Gardeners' World
+
+tuin 0:
+  url: https://www.gardenersworldmagazine.nl/groene-school/tuinklussen/
+  title: Tuinklussen
+
+boer 0:
+  url: https://stadsboerinrotterdam.nl/
+  title: Stadsboerin Rotterdam
+
+oog 0:
+  url: https://www.nporadio1.nl/programmas/nos-met-het-oog-op-morgen/fragmenten
+  title: Met het Oog op Morgen
+
+nms 0:
+  url: https://www.vpro.nl/nooit-meer-slapen
+  title: Nooit Meer Slapen
+
+ovt 0:
+  url: https://www.vpro.nl/ovt
+  title: OVT
+
+buiten 0:
+  url: https://www.vpro.nl/buitenhof
+  title: Buitenhof
+
+vroege 0:
+  url: https://www.bnnvara.nl/vroegevogels
+  title: Vroege Vogels
+
+1v 0:
+  url: https://eenvandaag.avrotros.nl/
+  title: EenVandaag
+
+tw 0:
+  url: https://tweakers.net/
+  title: Tweakers
+
+tw 1:
+  url: https://tweakers.net/zoeken/?keyword=<query>
+  title: Tweakers
+
+wacht 0:
+  url: https://proton.me/nl/pass/password-generator/
+  title: Wachtwoordgenerator
+
+tekstaro 0:
+  url: https://tekstaro.com/
+  title: Tekstaro de Esperanto
+
+tekst 0:
+  include: tekstaro 0
+
+te 0:
+  include: tekstaro 0
+
+piv 0:
+  url: https://vortaro.net/
+  title: PIV
+
+piv 1:
+  url: https://vortaro.net/#<vorto>_kd
+  title: PIV
+
+piv20 0:
+  url: https://2020.vortaro.net/
+  title: PIV 2020
+
+piv20 1:
+  url: https://2020.vortaro.net/#<vorto>_kd
+  title: PIV 2020
+
+vortaro 0:
+  include: piv 0
+
+vortaro 1:
+  include: piv 1
+
+vortaro20 0:
+  include: piv20 0
+
+vortaro20 1:
+  include: piv20 1
+
+revo 0:
+  url: https://retavortaro.de
+  title: Reta Vortaro
+
+revo 1:
+  url: https://retavortaro.de/revo/dlg/index-2r.html?q=<vorto>
+  title: Reta Vortaro
+
+bovo 0:
+  url: https://bona-vortaro.org/
+  title: Bona Vortaro
+
+bovo 1:
+  url: https://bona-vortaro.org/?q=<vorto>&l=nl%2Cen%2Cpl%2Cfr
+  title: Bona Vortaro
+
+vornl 0:
+  url: https://vortaro.nl/
+  title: Vortaro.nl
+
+vornl 1:
+  url: https://vortaro.nl/?v=<vorto>
+  title: Vortaro.nl
+
+vortaronl 0:
+  include: vornl 0
+
+vortaronl 1:
+  include: vornl 1
+
+obieb 0:
+  url: https://www.onlinebibliotheek.nl/
+  title: Online Bibliotheek
+
+obieb 1:
+  url: https://www.onlinebibliotheek.nl/zoekresultaten.catalogus.html?q=<boek>
+  title: Online Bibliotheek
+
+rbieb 0:
+  url: https://www.bibliotheek.rotterdam.nl/
+  title: Bibliotheek Rotterdam
+
+rbieb 1:
+  url: https://www.bibliotheek.rotterdam.nl/aanbod?query=<boek>
+  title: Bibliotheek Rotterdam
+
+kbieb 0:
+  url: https://www.kb.nl/
+  title: KB nationale bibliotheek
+
+kb 0:
+  url: https://catalogus.kb.nl/
+  title: KB-catalogus
+
+kb 1:
+  url: https://catalogus.kb.nl/nde/search?query=<query>&tab=LibraryCatalog&search_scope=MyInstitution&lang=nl&vid=31UKB_OPC:KB2026
+  title: KB-catalogus
+
+kbieb 1:
+  include: kb 1
+
+kboud 1:
+  url: https://webggc.oclc.org/cbs/xslt/DB=2.37/SET=4/TTL=1//CMD?ACT=SRCHA&IKT=1016&SRT=RLV&TRM=<query>&LNG=NE
+  title: KB-catalogus oud
+
+bn 0:
+  url: https://www.bn.org.pl/
+  title: Biblioteka Narodowa
+
+bn 1:
+  url: https://katalogi.bn.org.pl/discovery/search?query=any,contains,<query>&tab=LibraryCatalog&vid=48OMNIS_NLOP:48OMNIS_NLOP&lang=pl&offset=0
+  title: Biblioteka Narodowa
+
+issn 0:
+  url: https://plus.issn.org/search
+  title: ISSN
+
+issn 1:
+  url: https://plus.issn.org/search?query=<ISSN>
+  title: ISSN
+
+issnp 0:
+  url: https://portal.issn.org/
+  title: ISSN Portal
+
+issnp 1:
+  url: https://portal.issn.org/search?search=<ISSN>
+  title: ISSN Portal
+
+marc 0:
+  url: https://www.loc.gov/marc/
+  title: MARC 21
+
+marcb 0:
+  url: https://www.loc.gov/marc/bibliographic/
+  title: MARC 21 bibliographic
+
+marcb 1:
+  url: https://www.loc.gov/marc/bibliographic/bd<field>.html
+  title: MARC 21 bibliographic
+
+march 0:
+  url: https://www.loc.gov/marc/holdings/
+  title: MARC 21 holdings
+
+march 1:
+  url: https://www.loc.gov/marc/holdings/hd<field>.html
+  title: MARC 21 holdings
+
+marca 0:
+  url: https://www.loc.gov/marc/authority/
+  title: MARC 21 authority
+
+marca 1:
+  url: https://www.loc.gov/marc/authority/ad<field>.html
+  title: MARC 21 authority
+
+rda 0:
+  url: https://original.rdatoolkit.org/
+  title: RDA Toolkit
+
+rd 1:
+  url: https://duckduckgo.com/?q=<query>%20site:reddit.com
+  title: Reddit via DuckDuckGo
+
+dain 0:
+  url: https://noai.duckduckgo.com/
+  title: DuckDuckGo No-AI
+
+dain 1:
+  url: https://noai.duckduckgo.com/?q=<query>
+  title: DuckDuckGo No-AI
+
+gnl 1:
+  url: https://www.google.com/search?hl=nl&lr=lang_nl&q=<query>&ie=utf-8
+  title: Google Nederlands
+
+gpl 1:
+  url: https://www.google.com/search?hl=pl&lr=lang_pl&q=<query>&ie=utf-8
+  title: Google polski
+
+gen 1:
+  url: https://www.google.com/search?lr=lang_en&q=<query>&ie=utf-8
+  title: Google English
+
+afk 0:
+  url: http://afkorting.nl/
+  title: Afkorting.nl
+
+afk 1:
+  url: http://afkorting.nl/cgi-local/s.pl?pg=a&s=<afkorting>
+  title: Afkorting.nl
+
+typepl 0:
+  url: https://polish.typeit.org/
+  title: TypeIt PL
+
+typeeo 0:
+  url: https://esperanto.typeit.org/
+  title: TypeIt EO
+
+typeru 0:
+  url: https://russian.typeit.org/
+  title: TypeIt RU
+
+typesym 0:
+  url: https://symbols.typeit.org/
+  title: TypeIt symbols
+
+typemath 0:
+  url: https://math.typeit.org/
+  title: TypeIt math
+
+knmi 0:
+  url: https://www.knmi.nl/nederland-nu/weer/verwachtingen
+  title: KNMI-verwachtingen
+
+m 0:
+  url: https://mapy.com/nl/turisticka?x=4.3737059&y=51.9847985&z=11
+  title: Mapy.com
+
+mapy 0:
+  include: m 0
+
+m 1:
+  url: https://mapy.com/nl/zakladni?q=<place>
+  title: Mapy.com
+
+m 2:
+  url: 'https://mapy.com/zakladni?q=<stad: {type: city}>%2C%20<straat>'
+  title: Mapy.com
+
+topo 0:
+  url: https://topokaartnederland.nl/
+  title: Topografische kaart NL
+
+topotijd 0:
+  url: https://www.topotijdreis.nl/
+  title: Topotijdreis
+
+fiets 0:
+  url: https://www.fietsknoop.nl/fietsroute-planner
+  title: Fietknoop
+  description: Fietknoop - fietsroute
+
+wandel 0:
+  url: https://www.fietsknoop.nl/wandelroute-planner
+  title: Fietknoop
+  description: Fietknoop - wandelroute
+
+up 0:
+  url: https://upolujebooka.pl/
+  title: UpolujEbooka.pl
+
+up 1:
+  url: https://upolujebooka.pl/szukaj,<e-book>.html#search
+  title: UpolujEbooka.pl
+
+upoluj 0:
+  include: up 0
+
+upoluj 1:
+  include: up 1
+
+empik 0:
+  url: https://www.empik.com/go/katalog
+  title: Empik Go
+  description: Empik Go - katalog tytułów
+
+sczyt 0:
+  url: https://swiatczytnikow.pl/
+  title: Świat Czytników
+
+lcz 0:
+  url: https://lubimyczytac.pl/
+  title: Lubimy Czytać
+
+lcz 1:
+  url: https://lubimyczytac.pl/szukaj/ksiazki?phrase=<query>
+  title: Lubimy Czytać
+
+ov 0:
+  url: https://www.ovlive.nl/
+  title: OV live
+
+ns 0:
+  url: https://www.ns.nl/
+  title: NS
+
+9292 0:
+  url: https://9292.nl/
+  title: 9292.nl
+
+ret 0:
+  url: https://www.ret.nl/
+  title: RET
+
+retd 0:
+  url: https://www.ret.nl/home/reizen/dienstregeling.html
+  title: RET
+  description: RET - dienstregeling
+
+retb 1:
+  url: https://www.ret.nl/home/reizen/dienstregeling/bus-<busnummer>/
+  title: RET bus
+  description: RET - dienstregeling bus
+
+rett 1:
+  url: https://www.ret.nl/home/reizen/dienstregeling/tram-<tramnummer>/
+  title: RET tram
+  description: RET - dienstregeling tram
+
+retm 1:
+  url: https://www.ret.nl/home/reizen/dienstregeling/metro-<metronummer>.html
+  title: RET metro
+  description: RET - dienstregeling metro
+
+gpt 0:
+  url: https://chatgpt.com/
+  title: ChatGPT
+
+gpt 1:
+  url: https://chatgpt.com/?q=<prompt>
+  title: ChatGPT
+  description: ChatGPT + prompt
+
+vis 0:
+  url: https://send.vis.ee/
+  title: send.vis.ee
+
