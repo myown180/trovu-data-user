@@ -16,10 +16,6 @@ w 2:
   url: https://<language>.wikipedia.org/wiki/Special:Search?go=Article&search=<query>
   title: Wikipedia
 
-wnl 1:
-  url: https://nl.wikipedia.org/wiki/Special:Search?go=Article&search=<query>
-  title: Wikipedia NL
-
 wnlr 0:
   url: https://nl.wikipedia.org/wiki/Speciaal:Willekeurig
   title: Wikipedia NL - willekeurig
