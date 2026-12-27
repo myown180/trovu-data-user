@@ -5,10 +5,10 @@
 
 namespaces:
 - o
-- en
-- .us
+- nl
+- .nl
 - github: .
   name: my
-# defaultKeyword: g 
-language: en
-country: us
+defaultKeyword: d 
+language: nl
+country: nl
