@@ -738,5 +738,10 @@ vis 0:
 trovu 0:
   url: https://trovu.net/#github=myown180
   title: trovu.net
+trovu 1:
+  url: https://trovu.net/#github=myown180&query=<query>
+  title: trovu.net
 t 0:
   include: trovu 0  
+t 1:
+  include: trovu 1
