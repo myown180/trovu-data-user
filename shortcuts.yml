@@ -112,7 +112,7 @@ taal 1:
   url: https://duckduckgo.com/?q=<query>+%28site%3Aonzetaal.nl+OR+site%3Ataaladvies.net+OR+site%3Avlaanderen.be/team-taaladvies/taaladviezen%29
   title: Taaladvies via DuckDuckGo
 gtaal 1:
-  url: https://www.google.com/search?q=<query>+%28site%3Aonzetaal.nl+OR+site%3Ataaladvies.net+OR+site%3Avlaanderen.be%29
+  url: https://www.google.com/search?q=<query>+site%3Aonzetaal.nl+OR+site%3Ataaladvies.net+OR+site%3Avlaanderen.be
   title: Taaladvies via Google
 ot 0:
   url: https://onzetaal.nl/taalloket
@@ -717,3 +717,7 @@ gpt 1:
 vis 0:
   url: https://send.vis.ee/
   title: send.vis.ee
+trovu 0:
+  url: https://trovu.net/#github=myown180
+  title: trovu.net
+  
