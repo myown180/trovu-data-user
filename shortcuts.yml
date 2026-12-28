@@ -147,31 +147,31 @@ dl 3:
   title: DeepL
 dpl 3:
   include: dl 3
-dlnl 2:
+dlnl 1:
   url: https://www.deepl.com/translator#auto/nl/<tekst>
   title: DeepL
-dplnl 2:
-  include: dlnl 2
-dlpl 2:
+dplnl 1:
+  include: dlnl 1
+dlpl 1:
   url: https://www.deepl.com/translator#auto/pl/<tekst>
   title: DeepL
-dplpl 2:
-  include: dlpl 2
-dlen 2:
+dplpl 1:
+  include: dlpl 1
+dlen 1:
   url: https://www.deepl.com/translator#auto/en/<tekst>
   title: DeepL
-dplen 2:
-  include: dlen 2
-dlfr 2:
+dplen 1:
+  include: dlen 1
+dlfr 1:
   url: https://www.deepl.com/translator#auto/fr/<tekst>
   title: DeepL
-dplfr 2:
-  include: dlfr 2
-dleo 2:
+dplfr 1:
+  include: dlfr 1
+dleo 1:
   url: https://www.deepl.com/translator#auto/eo/<tekst>
   title: DeepL
-dpleo 2:
-  include: dleo 2
+dpleo 1:
+  include: dleo 1
 edu 0:
   url: https://www.edukado.net
   title: Edukado.net
