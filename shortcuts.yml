@@ -331,6 +331,12 @@ lant 0:
 kino 0:
   url: https://kinorotterdam.nl/
   title: Kino Rotterdam
+watch 0:
+  url: https://www.justwatch.com/nl
+  title: JustWatch
+watch 1:
+  url: https://www.justwatch.com/nl/search?q=<query>
+  title: JustWatch
 npo 1:
   url: https://www.nporadio<radio>.nl/
   title: NPO radio
