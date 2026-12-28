@@ -123,36 +123,55 @@ ta 0:
 tabe 0:
   url: https://www.vlaanderen.be/team-taaladvies/taaladviezen
   title: Taaladvies België
-frvnl 0:
-  url: https://nl.forvo.com/
-  title: Forvo Nederlands
 frvnl 1:
-  url: https://nl.forvo.com/search/<woord>/
+  url: https://nl.forvo.com/search/<woord>/nl/
   title: Forvo Nederlands
-frven 0:
-  url: https://en.forvo.com/
-  title: Forvo English
 frven 1:
-  url: https://en.forvo.com/search/<word>/
+  url: https://nl.forvo.com/search/<word>/en/
   title: Forvo English
-frvfr 0:
-  url: https://fr.forvo.com/
-  title: Forvo Français
 frvfr 1:
-  url: https://fr.forvo.com/search/<mot>/
+  url: https://nl.forvo.com/search/<mot>/fr/
   title: Forvo Français
 dl 0:
   url: https://www.deepl.com/nl/translator
   title: DeepL
 dpl 0:
-  url: https://www.deepl.com/nl/translator
+  include: dl 0
+dl 2:
+  url: https://www.deepl.com/translator#auto/<lang>/<tekst>
   title: DeepL
+dpl 2:
+  include: dl 2
 dl 3:
   url: https://www.deepl.com/translator#<lang1>/<lang2>/<tekst>
   title: DeepL
 dpl 3:
-  url: https://www.deepl.com/translator#<lang1>/<lang2>/<tekst>
+  include: dl 3
+dlnl 2:
+  url: https://www.deepl.com/translator#auto/nl/<tekst>
   title: DeepL
+dplnl 2:
+  include: dlnl 2
+dlpl 2:
+  url: https://www.deepl.com/translator#auto/pl/<tekst>
+  title: DeepL
+dplpl 2:
+  include: dlpl 2
+dlen 2:
+  url: https://www.deepl.com/translator#auto/en/<tekst>
+  title: DeepL
+dplen 2:
+  include: dlen 2
+dlfr 2:
+  url: https://www.deepl.com/translator#auto/fr/<tekst>
+  title: DeepL
+dplfr 2:
+  include: dlfr 2
+dleo 2:
+  url: https://www.deepl.com/translator#auto/eo/<tekst>
+  title: DeepL
+dpleo 2:
+  include: dleo 2
 edu 0:
   url: https://www.edukado.net
   title: Edukado.net
@@ -478,6 +497,9 @@ buiten 0:
 vroege 0:
   url: https://www.bnnvara.nl/vroegevogels
   title: Vroege Vogels
+cbs 0:
+  url: https://www.cbs.nl/
+  title: CBS
 1v 0:
   url: https://eenvandaag.avrotros.nl/
   title: EenVandaag
@@ -703,8 +725,14 @@ ov 0:
 ns 0:
   url: https://www.ns.nl/
   title: NS
+ns 2:
+  url: https://www.ns.nl/reisplanner/#/?vertrek=<van>&vertrektype=treinstation&aankomst=<naar>&aankomsttype=treinstation&type=vertrek
+  title: NS
 9292 0:
   url: https://9292.nl/
+  title: 9292.nl
+9292 2:
+  url: https://9292.nl/?van=<van>&naar=<naar>
   title: 9292.nl
 ret 0:
   url: https://www.ret.nl/
