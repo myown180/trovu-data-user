@@ -222,6 +222,18 @@ bb 0:
 bb 1:
   url: https://boekenbalie.nl/#%7B%22hr-search%22%3A%7B%22search_term%22%3A%22<query>%22%2C%22filters%22%3A%5B%5D%2C%22sorting%22%3A%5B%5D%2C%22offsets%22%3A%7B%22category%22%3A6%2C%22brand%22%3A5%2C%22product%22%3A42%7D%7D%7D
   title: BoekenBalie
+dsl 0:
+  url: https://www.deslegte.com/
+  title: De Slegte
+dsl 1:
+  url: https://www.deslegte.com/boeken/?q=<query>
+  title: De Slegte
+dslr 0:
+  url: https://www.deslegte.com/rotterdam/
+  title: De Slegte Rotterdam
+dslr 1:
+  url: https://www.deslegte.com/rotterdam/boeken/?q=<query>
+  title: De Slegte Rotterdam
 knnvu 0:
   url: https://knnvuitgeverij.nl/
   title: KNNV Uitgeverij
@@ -726,4 +738,5 @@ vis 0:
 trovu 0:
   url: https://trovu.net/#github=myown180
   title: trovu.net
-  
+t 0:
+  include: trovu 0  
